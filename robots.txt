@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://durikim1-cpu.github.io/gear-deal-hub/sitemap.xml
